@@ -1,0 +1,15 @@
+{
+  "site_url": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/",
+  "sitemap_path": "/sitemap.xml",
+  "alert_mode": "log",
+  "recipients": ["seo-team@example.com"],
+  "timeout_seconds": 20,
+  "smtp": {
+    "host": "smtp.example.com",
+    "port": 587,
+    "security": "starttls",
+    "from": "seo-monitor@example.com",
+    "username": "seo-monitor@example.com",
+    "password_env": "SEO_SMTP_PASSWORD"
+  }
+}

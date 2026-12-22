@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+state/
+_site/
+*.sqlite3*
+config.json
+.env
