@@ -1,0 +1,124 @@
+name: SEO monitor and GitHub Pages
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths-ignore:
+      - 'README.md'
+      - 'evidence/**'
+  schedule:
+    # Avoid the busiest minutes at the start of each hour; UTC.
+    - cron: '7,37 * * * *'
+
+concurrency:
+  group: seo-monitor-and-pages
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  monitor:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+      pages: read
+    outputs:
+      monitor-code: ${{ steps.scan.outputs.monitor_code }}
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v6
+        with:
+          fetch-depth: 1
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Test monitor
+        run: |
+          python3 -m unittest -v test_monitor.py test_github_run.py
+          node test_dashboard.mjs
+
+      - name: Restore persistent state branch
+        shell: bash
+        run: |
+          set -euo pipefail
+          STATE_DIR="$RUNNER_TEMP/seo-monitor-state"
+          # The separate branch persists the database and history independently
+          # from the source branch and from expiring workflow artifacts.
+          set +e
+          git ls-remote --exit-code origin refs/heads/seo-monitor-state >/dev/null
+          status=$?
+          set -e
+          if [ "$status" -eq 0 ]; then
+            git fetch --no-tags origin refs/heads/seo-monitor-state:refs/remotes/origin/seo-monitor-state
+            git worktree add --detach "$STATE_DIR" refs/remotes/origin/seo-monitor-state
+          elif [ "$status" -eq 2 ]; then
+            git worktree add --orphan -b seo-monitor-state "$STATE_DIR"
+          else
+            echo "Could not read persistent state branch. Refusing to reset the baseline." >&2
+            exit "$status"
+          fi
+          echo "SEO_STATE_DIR=$STATE_DIR" >> "$GITHUB_ENV"
+
+      - name: Run real SEO monitor and build dashboard
+        id: scan
+        shell: bash
+        env:
+          SEO_SITE_URL: ${{ vars.SEO_SITE_URL }}
+          SEO_SITEMAP_PATH: ${{ vars.SEO_SITEMAP_PATH }}
+          SEO_ALERT_MODE: ${{ vars.SEO_ALERT_MODE }}
+          SEO_ALERT_RECIPIENTS: ${{ secrets.SEO_ALERT_RECIPIENTS }}
+          SEO_SMTP_HOST: ${{ secrets.SEO_SMTP_HOST }}
+          SEO_SMTP_PORT: ${{ vars.SEO_SMTP_PORT }}
+          SEO_SMTP_SECURITY: ${{ vars.SEO_SMTP_SECURITY }}
+          SEO_SMTP_FROM: ${{ secrets.SEO_SMTP_FROM }}
+          SEO_SMTP_USERNAME: ${{ secrets.SEO_SMTP_USERNAME }}
+          SEO_SMTP_PASSWORD: ${{ secrets.SEO_SMTP_PASSWORD }}
+        run: |
+          set -euo pipefail
+          python3 github_run.py --state-dir "$SEO_STATE_DIR" --site-dir site
+          echo "monitor_code=$(cat site/.monitor-result)" >> "$GITHUB_OUTPUT"
+          rm -f site/.monitor-result
+
+      - name: Persist monitor observations before deployment
+        shell: bash
+        run: |
+          set -euo pipefail
+          git -C "$SEO_STATE_DIR" config user.name "github-actions[bot]"
+          git -C "$SEO_STATE_DIR" config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git -C "$SEO_STATE_DIR" add -A
+          if ! git -C "$SEO_STATE_DIR" diff --cached --quiet; then
+            git -C "$SEO_STATE_DIR" commit -m "Save SEO monitor state (run $GITHUB_RUN_ID)"
+            state_commit=$(git -C "$SEO_STATE_DIR" rev-parse HEAD)
+            # Push from the original authenticated checkout (checkout v6 credentials).
+            git push origin "$state_commit:refs/heads/seo-monitor-state"
+          fi
+
+      - name: Upload dashboard for Pages
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: site
+
+  deploy:
+    needs: monitor
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy dashboard
+        id: deployment
+        uses: actions/deploy-pages@v4
+
+      - name: Report incomplete scan or delivery
+        if: needs.monitor.outputs.monitor-code != '0'
+        run: |
+          echo "Dashboard was published, but the monitor recorded an incomplete scan or alert delivery. See the monitor job log." >&2
+          exit 1
