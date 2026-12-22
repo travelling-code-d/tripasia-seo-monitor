@@ -1,20 +1,10 @@
 # TripAsia SEO Monitor — ready for GitHub Pages
 
-A deployable version of the Part 2 assignment. **GitHub Actions runs the actual Python monitor; GitHub Pages hosts the dashboard.** The site is static and needs no server, paid crawler or Python installation on your own computer. A separate Git branch stores the baseline between runs.
+**GitHub Actions runs the actual Python monitor; GitHub Pages hosts the dashboard.** The site is static and needs no server, paid crawler or Python installation on your own computer. A separate Git branch stores the baseline between runs.
 
 The included dashboard snapshot is from real verification runs before GitHub deployment. The first successful workflow creates a fresh baseline on GitHub, and later runs detect changes. SMTP is optional to start; no real email is sent until you configure it.
 
-## Quick setup — upload the folder and enable Pages
-
-1. **Extract this ZIP.** On GitHub, create a **new repository** (for example `tripasia-seo-monitor`) with default branch `main`. For a free GitHub Pages site, choose a public repository; a public repo and its dashboard are visible to anyone. Do not initialize a competing README if you plan to push all files by Git.
-2. Upload **the contents of the extracted folder to the repository root**, not the ZIP and not a nested folder. Use GitHub Desktop to publish the folder, or GitHub's **Add file → Upload files**. Confirm that GitHub shows the hidden folder and file `.github/workflows/seo-monitor.yml`. If your file picker skipped it, add that file via **Add file → Create new file** using that exact path and paste its contents. This is essential: it runs the monitor.
-3. In the repository, open **Settings → Pages → Build and deployment → Source → GitHub Actions**. The first upload may have triggered a workflow before Pages was enabled; if so, ignore that initial deployment failure.
-4. Open **Actions → SEO monitor and GitHub Pages → Run workflow → main → Run workflow**. The first live scan detects the sitemap and establishes the baseline; the workflow saves it and publishes the dashboard.
-5. Find the dashboard URL in **Settings → Pages**, or in the successful workflow's **Deploy to GitHub Pages** step. It will normally be `https://YOUR-USERNAME.github.io/tripasia-seo-monitor/`. The dashboard's **Run check on GitHub** button opens the workflow page; a repository collaborator can trigger an additional check there.
-
-**That's enough to run the monitor in log mode.** The workflow repeats automatically at **:07 and :37 of every hour (UTC)**, based on GitHub's scheduled workflow service. GitHub may delay or skip a scheduled execution; the dashboard labels its next check as planned and shows the actual last completed run.
-
-The workflow creates a branch named `seo-monitor-state` automatically on its first successful state save. Do not delete it or protect it against the repository's workflow token. It persists previous snapshots, detection records, delivery state and scan history, so a new runner does not reset the monitor each time.
+The workflow repeats automatically at **:07 and :37 of every hour (UTC)**, based on GitHub's scheduled workflow service. GitHub may delay or skip a scheduled execution; the dashboard labels its next check as planned and shows the actual last completed run.
 
 ### What the dashboard shows
 
