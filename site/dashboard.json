@@ -1,0 +1,336 @@
+{
+  "siteUrl": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/",
+  "sitemapUrl": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/sitemap.xml",
+  "pages": {
+    "https://tripasia-test-site-974959403130.asia-southeast1.run.app/": {
+      "canonical": [
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/"
+      ],
+      "canonical_http": [],
+      "h1": [
+        "Travel across Southeast Asia by bus, train, ferry and plane"
+      ],
+      "http_status": 200,
+      "in_sitemap": true,
+      "redirect_to": null,
+      "representation": "html",
+      "robots_meta": {
+        "all": "index, follow"
+      },
+      "title": [
+        "TripAsia: Buses, Trains, Ferries and Flights in Southeast Asia"
+      ],
+      "x_robots_tag": {
+        "all": "index, follow"
+      },
+      "html_metadata": "current",
+      "checked_in_last_run": true,
+      "last_observed_at": "2026-12-22T18:27:14Z"
+    },
+    "https://tripasia-test-site-974959403130.asia-southeast1.run.app/about": {
+      "canonical": [
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/about"
+      ],
+      "canonical_http": [],
+      "h1": [
+        "About TripAsia"
+      ],
+      "http_status": 200,
+      "in_sitemap": true,
+      "redirect_to": null,
+      "representation": "html",
+      "robots_meta": {
+        "all": "index, follow"
+      },
+      "title": [
+        "About TripAsia | TripAsia"
+      ],
+      "x_robots_tag": {
+        "all": "index, follow"
+      },
+      "html_metadata": "current",
+      "checked_in_last_run": true,
+      "last_observed_at": "2026-12-22T18:27:17Z"
+    },
+    "https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/chiang-mai": {
+      "canonical": [],
+      "canonical_http": [],
+      "h1": [
+        "Travel to Chiang Mai"
+      ],
+      "http_status": 200,
+      "in_sitemap": true,
+      "redirect_to": null,
+      "representation": "html",
+      "robots_meta": {
+        "all": "index, follow"
+      },
+      "title": [
+        "Chiang Mai Travel Guide: Getting There and Around | TripAsia"
+      ],
+      "x_robots_tag": {
+        "all": "index, follow"
+      },
+      "html_metadata": "current",
+      "checked_in_last_run": true,
+      "last_observed_at": "2026-12-22T18:27:21Z"
+    },
+    "https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/hanoi": {
+      "canonical": [
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/hanoi"
+      ],
+      "canonical_http": [],
+      "h1": [
+        "Travel to Hanoi"
+      ],
+      "http_status": 200,
+      "in_sitemap": true,
+      "redirect_to": null,
+      "representation": "html",
+      "robots_meta": {
+        "all": "index, follow"
+      },
+      "title": [
+        "Hanoi Travel Guide: Buses, Trains and Day Trips | TripAsia"
+      ],
+      "x_robots_tag": {
+        "all": "index, follow"
+      },
+      "html_metadata": "current",
+      "checked_in_last_run": true,
+      "last_observed_at": "2026-12-22T18:27:24Z"
+    },
+    "https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/krabi": {
+      "canonical": [
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/krabi"
+      ],
+      "canonical_http": [],
+      "h1": [
+        "Travel to Krabi"
+      ],
+      "http_status": 200,
+      "in_sitemap": true,
+      "redirect_to": null,
+      "representation": "html",
+      "robots_meta": {
+        "all": "index, follow"
+      },
+      "title": [
+        "Krabi Travel Guide: Ferries, Buses & Island Transfers | TripAsia"
+      ],
+      "x_robots_tag": {
+        "all": "index, follow"
+      },
+      "html_metadata": "current",
+      "checked_in_last_run": true,
+      "last_observed_at": "2026-12-22T18:27:26Z"
+    },
+    "https://tripasia-test-site-974959403130.asia-southeast1.run.app/guides/andaman-island-hopping": {
+      "canonical": [
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/guides/andaman-island-hopping"
+      ],
+      "canonical_http": [],
+      "h1": [
+        "Island hopping in the Andaman Sea"
+      ],
+      "http_status": 200,
+      "in_sitemap": true,
+      "redirect_to": null,
+      "representation": "html",
+      "robots_meta": {
+        "all": "index, follow"
+      },
+      "title": [
+        "Andaman Sea Island Hopping: Ferry Routes and Seasons | TripAsia"
+      ],
+      "x_robots_tag": {
+        "all": "index, follow"
+      },
+      "html_metadata": "current",
+      "checked_in_last_run": true,
+      "last_observed_at": "2026-12-22T18:27:29Z"
+    },
+    "https://tripasia-test-site-974959403130.asia-southeast1.run.app/guides/thailand-overnight-trains": {
+      "canonical": [
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/guides/thailand-overnight-trains"
+      ],
+      "canonical_http": [],
+      "h1": [
+        "Thailand's overnight trains: a practical guide"
+      ],
+      "http_status": 200,
+      "in_sitemap": true,
+      "redirect_to": null,
+      "representation": "html",
+      "robots_meta": {
+        "all": "index, follow"
+      },
+      "title": [
+        "Thailand Overnight Trains: Classes, Routes and Tips | TripAsia"
+      ],
+      "x_robots_tag": {
+        "all": "index, follow"
+      },
+      "html_metadata": "current",
+      "checked_in_last_run": true,
+      "last_observed_at": "2026-12-22T18:27:31Z"
+    },
+    "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-chiang-mai": {
+      "canonical": [
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-chiang-mai"
+      ],
+      "canonical_http": [],
+      "h1": [
+        "Bangkok to Chiang Mai"
+      ],
+      "http_status": 200,
+      "in_sitemap": true,
+      "redirect_to": null,
+      "representation": "html",
+      "robots_meta": {
+        "all": "index, follow"
+      },
+      "title": [
+        "Cheap Bangkok to Chiang Mai Tickets | TripAsia"
+      ],
+      "x_robots_tag": {
+        "all": "index, follow"
+      },
+      "html_metadata": "current",
+      "checked_in_last_run": true,
+      "last_observed_at": "2026-12-22T18:27:34Z"
+    },
+    "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-pattaya": {
+      "canonical_http": [],
+      "http_status": 301,
+      "in_sitemap": true,
+      "redirect_to": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/",
+      "x_robots_tag": {
+        "all": "index, follow"
+      },
+      "html_metadata": "last_valid_if_any",
+      "checked_in_last_run": true,
+      "last_observed_at": "2026-12-22T18:27:36Z"
+    },
+    "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-siem-reap": {
+      "canonical": [
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-siem-reap"
+      ],
+      "canonical_http": [],
+      "h1": [
+        "Bangkok to Siem Reap"
+      ],
+      "http_status": 200,
+      "in_sitemap": true,
+      "redirect_to": null,
+      "representation": "html",
+      "robots_meta": {
+        "all": "index, follow"
+      },
+      "title": [
+        "Bangkok to Siem Reap by Bus or Flight | TripAsia"
+      ],
+      "x_robots_tag": {
+        "all": "index, follow"
+      },
+      "html_metadata": "current",
+      "checked_in_last_run": true,
+      "last_observed_at": "2026-12-22T18:27:39Z"
+    },
+    "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/hanoi-to-sapa": {
+      "canonical": [
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/hanoi-to-sapa"
+      ],
+      "canonical_http": [],
+      "h1": [
+        "Cheap tickets from Hanoi to Sapa"
+      ],
+      "http_status": 200,
+      "in_sitemap": true,
+      "redirect_to": null,
+      "representation": "html",
+      "robots_meta": {
+        "all": "index, follow"
+      },
+      "title": [
+        "Hanoi to Sapa by Sleeper Bus, Limousine Van or Train | TripAsia"
+      ],
+      "x_robots_tag": {
+        "all": "index, follow"
+      },
+      "html_metadata": "current",
+      "checked_in_last_run": true,
+      "last_observed_at": "2026-12-22T18:27:41Z"
+    },
+    "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/phuket-to-krabi": {
+      "canonical": [
+        "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/phuket-to-krabi"
+      ],
+      "canonical_http": [],
+      "h1": [
+        "Phuket to Krabi"
+      ],
+      "http_status": 200,
+      "in_sitemap": true,
+      "redirect_to": null,
+      "representation": "html",
+      "robots_meta": {
+        "all": "index, follow"
+      },
+      "title": [
+        "Phuket to Krabi by Ferry, Bus or Minivan | TripAsia"
+      ],
+      "x_robots_tag": {
+        "all": "index, follow"
+      },
+      "html_metadata": "current",
+      "checked_in_last_run": true,
+      "last_observed_at": "2026-12-22T18:27:44Z"
+    }
+  },
+  "runs": [
+    {
+      "started": "2026-12-22T18:26:24+00:00",
+      "finished": "2026-12-22T18:27:04+00:00",
+      "pages": 12,
+      "requests": 15,
+      "changes": 0,
+      "errors": 0,
+      "checked": 12,
+      "discoveryComplete": true,
+      "errorDetails": [],
+      "kind": "Local verification",
+      "result": "success",
+      "alertMode": "log",
+      "baselineComplete": true,
+      "workflowRun": ""
+    },
+    {
+      "started": "2026-12-22T18:27:04+00:00",
+      "finished": "2026-12-22T18:27:44+00:00",
+      "pages": 12,
+      "requests": 15,
+      "changes": 0,
+      "errors": 0,
+      "checked": 12,
+      "discoveryComplete": true,
+      "errorDetails": [],
+      "kind": "Local verification",
+      "result": "success",
+      "alertMode": "log",
+      "baselineComplete": true,
+      "workflowRun": ""
+    }
+  ],
+  "changes": [],
+  "lastChecked": "2026-12-22T18:27:44+00:00",
+  "schedule": false,
+  "scheduleText": "Every 30 minutes at :07 and :37 UTC (planned)",
+  "initialSnapshot": true,
+  "mode": "log",
+  "smtp": "not configured",
+  "pendingAlerts": 0,
+  "workflowUrl": null,
+  "siteHealth": "reachable",
+  "baselineComplete": true
+}
