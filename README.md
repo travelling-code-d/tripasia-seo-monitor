@@ -86,36 +86,3 @@ site/.nojekyll                      No Jekyll processing
 evidence/                           Actual local verification logs and test output
 README.md                          This setup, operation and limits guide
 ```
-
-Only `site/` is published. State commits are stored in the dedicated `seo-monitor-state` branch, under a directory per target. The workflow token uses write permission for contents only in the scan job; deployment uses the required Pages and OIDC permissions. Repository rules may restrict these permissions; if the branch push fails, review the workflow log and repository/organization Actions policy. Do not give the workflow a personal access token unless your organization has a specific approved requirement.
-
-## Test locally before uploading (optional)
-
-In a terminal with Python 3.10 or later:
-
-```bash
-python -m unittest -v test_monitor.py test_github_run.py
-# Optional, if Node.js is installed: node test_dashboard.mjs
-python github_run.py --state-dir state --site-dir site
-python -m http.server 8000 --directory site
-```
-
-Open `http://localhost:8000`. Run the adapter again using the same state directory to compare against the existing baseline and refresh the page. A file:// URL may block fetching dashboard.json, so use the local HTTP server or Pages URL. For standalone scheduling or SMTP config, `monitor.py --config config.example.json --db state.sqlite3 --every 30` is still available; edit a private copy of the example configuration as needed.
-
-## Real verification / known limits
-
-**Observed:** On 22 Dec 2026 the actual GitHub adapter was executed locally twice against TripAsia. Each scan discovered 12 URLs in the two child sitemaps and made 15 HTTP requests. All 12 pages were observed in both scans; the second scan detected zero changed fields. All 18 Python tests passed, the static dashboard regression test passed, and a local Git test restored the persisted SQLite baseline and both run records from a fresh checkout. The included `evidence/` folder contains the actual logs (not simulated GitHub deployment). GitHub Pages cannot be published without a repository owned by you and the Pages settings enabled; this ZIP prepares every file, but no repository was created in your account here. It must still be uploaded and enabled. A public repository's source and state branch are visible, as are the sitemap URLs and metadata on the Pages site; **only use this public setup for the supplied fictional site or other publicly shareable data**. The secrets are not stored in either branch. Private Pages availability depends on your GitHub plan and organization settings.
-
-- The 30-minute schedule is best effort, may be delayed/skipped under GitHub load, and scheduled workflows in public repositories can be disabled after 60 days without repository activity. The committed state branch is durable, not a guarantee of uptime.
-- Checks cannot see changes that occur and revert between scans. Failed discovery/requests may delay detection. Actual index inclusion, rankings and JS-rendered content require separate checks.
-- The demo site is small; long or very large sitemaps may exceed the 15-minute Actions job timeout and should be batched. One request per second is enforced within the monitor process. Avoid running multiple independent monitors against the same target at the same time: pause the existing ChatGPT hourly monitor once the GitHub workflow is working.
-- SMTP secrets are optional; no mail is sent in log mode. Public GitHub runner network policies or mail-provider restrictions can prevent outbound SMTP. The adapter marks such delivery as pending, not sent.
-- SQLite state and Git history grow over time; the exported dashboard caps history to 150 runs and 500 changed fields. Periodically review repository size and archive old state before retention needs change.
-- The workflow's state branch push precedes Pages publication. If Pages deployment temporarily fails, the next workflow uses the persisted baseline again and republished history remains available.
-- SMTP acceptance and persisting a delivery result cannot be made perfectly atomic across an SMTP server and a Git push; a crash between acceptance and persisting state could resend one digest. The monitor supplies a stable event identifier for deduplication.
-
-### Reference documentation
-
-- [GitHub Pages publishing source](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
-- [Custom Pages workflows](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages)
-- [Scheduled workflow behavior](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#schedule)
