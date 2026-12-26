@@ -1,49 +1,57 @@
-2026-12-26T08:34:18Z INFO RUN_START utc=2026-12-26T08:34:18+00:00 site=https://tripasia-test-site-974959403130.asia-southeast1.run.app/
-2026-12-26T08:34:18Z INFO SITEMAP_INDEX url=https://tripasia-test-site-974959403130.asia-southeast1.run.app/sitemap.xml child_files=2
-2026-12-26T08:34:19Z INFO SITEMAP_FILE url=https://tripasia-test-site-974959403130.asia-southeast1.run.app/sitemap-pages.xml entries=7
-2026-12-26T08:34:20Z INFO SITEMAP_FILE url=https://tripasia-test-site-974959403130.asia-southeast1.run.app/sitemap-routes.xml entries=5
-2026-12-26T08:34:20Z INFO DISCOVERY unique_urls=12 baseline=False
-2026-12-26T08:34:21Z INFO PAGE url=https://tripasia-test-site-974959403130.asia-southeast1.run.app/ html_metadata=current snapshot={"canonical": ["https://tripasia-test-site-974959403130.asia-southeast1.run.app/"], "canonical_http": [], "h1": ["Travel across Southeast Asia by bus, train, ferry and plane"], "http_status": 200, "in_sitemap": true, "redirect_to": null, "representation": "html", "robots_meta": {"all": "index, follow"}, "title": ["TripAsia: Buses, Trains, Ferries and Flights in Southeast Asia"], "x_robots_tag": {"all": "index, follow"}}
-2026-12-26T08:34:22Z INFO PAGE url=https://tripasia-test-site-974959403130.asia-southeast1.run.app/about html_metadata=current snapshot={"canonical": ["https://tripasia-test-site-974959403130.asia-southeast1.run.app/about"], "canonical_http": [], "h1": ["About TripAsia"], "http_status": 200, "in_sitemap": true, "redirect_to": null, "representation": "html", "robots_meta": {"all": "index, follow"}, "title": ["About TripAsia | TripAsia"], "x_robots_tag": {"all": "index, follow"}}
-2026-12-26T08:34:23Z INFO PAGE url=https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/chiang-mai html_metadata=current snapshot={"canonical": ["https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/chiang-mai"], "canonical_http": [], "h1": ["Travel to Chiang Mai"], "http_status": 200, "in_sitemap": true, "redirect_to": null, "representation": "html", "robots_meta": {"all": "index, follow"}, "title": ["Chiang Mai Travel Guide: Getting There and Around | TripAsia"], "x_robots_tag": {"all": "index, follow"}}
-2026-12-26T08:34:24Z INFO PAGE url=https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/hanoi html_metadata=current snapshot={"canonical": ["https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/hanoi"], "canonical_http": [], "h1": ["Travel to Hanoi"], "http_status": 200, "in_sitemap": true, "redirect_to": null, "representation": "html", "robots_meta": {"all": "index, follow"}, "title": ["Hanoi Travel Guide: Buses, Trains and Day Trips | TripAsia"], "x_robots_tag": {"all": "index, follow"}}
-2026-12-26T08:34:25Z INFO PAGE url=https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/krabi html_metadata=current snapshot={"canonical": ["https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/krabi"], "canonical_http": [], "h1": ["Travel to Krabi"], "http_status": 200, "in_sitemap": true, "redirect_to": null, "representation": "html", "robots_meta": {"all": "index, follow"}, "title": ["Krabi Travel Guide: Ferries, Buses & Island Transfers | TripAsia"], "x_robots_tag": {"all": "index, follow"}}
-2026-12-26T08:34:26Z INFO PAGE url=https://tripasia-test-site-974959403130.asia-southeast1.run.app/guides/andaman-island-hopping html_metadata=current snapshot={"canonical": ["https://tripasia-test-site-974959403130.asia-southeast1.run.app/guides/andaman-island-hopping"], "canonical_http": [], "h1": ["Island hopping in the Andaman Sea"], "http_status": 200, "in_sitemap": true, "redirect_to": null, "representation": "html", "robots_meta": {"all": "index, follow"}, "title": ["Andaman Sea Island Hopping: Ferry Routes and Seasons | TripAsia"], "x_robots_tag": {"all": "index, follow"}}
-2026-12-26T08:34:27Z INFO PAGE url=https://tripasia-test-site-974959403130.asia-southeast1.run.app/guides/thailand-overnight-trains html_metadata=current snapshot={"canonical": ["https://tripasia-test-site-974959403130.asia-southeast1.run.app/guides/thailand-overnight-trains"], "canonical_http": [], "h1": ["Thailand Overnight Trains: Classes, Routes and Tips"], "http_status": 200, "in_sitemap": true, "redirect_to": null, "representation": "html", "robots_meta": {"all": "index, follow"}, "title": ["Thailand Overnight Trains: Classes, Routes and Tips | TripAsia"], "x_robots_tag": {"all": "index, follow"}}
-2026-12-26T08:34:28Z INFO PAGE url=https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-chiang-mai html_metadata=current snapshot={"canonical": ["https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-chiang-mai"], "canonical_http": [], "h1": ["Bangkok to Chiang Mai"], "http_status": 200, "in_sitemap": true, "redirect_to": null, "representation": "html", "robots_meta": {"all": "index, follow"}, "title": ["Bangkok to Chiang Mai by Bus, Train or Flight | TripAsia"], "x_robots_tag": {"all": "index, follow"}}
-2026-12-26T08:34:29Z INFO PAGE url=https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-pattaya html_metadata=current snapshot={"canonical": ["https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-pattaya"], "canonical_http": [], "h1": [], "http_status": 200, "in_sitemap": true, "redirect_to": null, "representation": "html", "robots_meta": {"all": "index, follow"}, "title": ["Bangkok to Pattaya by Bus, Minivan or Taxi | TripAsia"], "x_robots_tag": {"all": "index, follow"}}
-2026-12-26T08:34:30Z INFO PAGE url=https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-siem-reap html_metadata=current snapshot={"canonical": ["https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-siem-reap"], "canonical_http": [], "h1": ["Bangkok to Siem Reap"], "http_status": 200, "in_sitemap": true, "redirect_to": null, "representation": "html", "robots_meta": {"all": "index, follow"}, "title": ["Bangkok to Siem Reap by Bus or Flight | TripAsia"], "x_robots_tag": {"all": "index, follow"}}
-2026-12-26T08:34:31Z INFO PAGE url=https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/hanoi-to-sapa html_metadata=current snapshot={"canonical": ["https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/hanoi-to-sapa"], "canonical_http": [], "h1": ["Hanoi to Sapa"], "http_status": 200, "in_sitemap": true, "redirect_to": null, "representation": "html", "robots_meta": {"all": "index, follow"}, "title": ["Hanoi to Sapa by Sleeper Bus, Limousine Van or Train | TripAsia"], "x_robots_tag": {"all": "index, follow"}}
-2026-12-26T08:34:32Z INFO PAGE url=https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/phuket-to-krabi html_metadata=current snapshot={"canonical": ["https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/phuket-to-krabi"], "canonical_http": [], "h1": ["Phuket to Krabi"], "http_status": 200, "in_sitemap": true, "redirect_to": null, "representation": "html", "robots_meta": {"all": "index, follow"}, "title": ["Phuket to Krabi by Ferry, Bus or Minivan | TripAsia"], "x_robots_tag": {"all": "index, follow"}}
-2026-12-26T08:34:32Z INFO SCAN_SUMMARY pages=12 requests=15 changed_fields=5 unobserved=0
-2026-12-26T08:34:32Z INFO ALERT id=d6e132129d380a8e663e mode=log
+2026-12-26T15:15:47Z INFO RUN_START utc=2026-12-26T15:15:47+00:00 site=https://tripasia-test-site-974959403130.asia-southeast1.run.app/
+2026-12-26T15:15:47Z INFO SITEMAP_INDEX url=https://tripasia-test-site-974959403130.asia-southeast1.run.app/sitemap.xml child_files=2
+2026-12-26T15:15:48Z INFO SITEMAP_FILE url=https://tripasia-test-site-974959403130.asia-southeast1.run.app/sitemap-pages.xml entries=7
+2026-12-26T15:15:49Z INFO SITEMAP_FILE url=https://tripasia-test-site-974959403130.asia-southeast1.run.app/sitemap-routes.xml entries=6
+2026-12-26T15:15:49Z INFO DISCOVERY unique_urls=13 baseline=False
+2026-12-26T15:15:49Z INFO ADDED_TO_SITEMAP url=https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/krabi-to-koh-lanta
+2026-12-26T15:15:50Z INFO PAGE url=https://tripasia-test-site-974959403130.asia-southeast1.run.app/ html_metadata=current snapshot={"canonical": ["https://tripasia-test-site-974959403130.asia-southeast1.run.app/"], "canonical_http": [], "h1": ["Travel across Southeast Asia by bus, train, ferry and plane"], "http_status": 200, "in_sitemap": true, "redirect_to": null, "representation": "html", "robots_meta": {"all": "index, follow"}, "title": ["TripAsia: Buses, Trains, Ferries and Flights in Southeast Asia"], "x_robots_tag": {"all": "index, follow"}}
+2026-12-26T15:15:51Z INFO PAGE url=https://tripasia-test-site-974959403130.asia-southeast1.run.app/about html_metadata=current snapshot={"canonical": ["https://tripasia-test-site-974959403130.asia-southeast1.run.app/about"], "canonical_http": [], "h1": ["About TripAsia"], "http_status": 200, "in_sitemap": true, "redirect_to": null, "representation": "html", "robots_meta": {"all": "index, follow"}, "title": ["About TripAsia | TripAsia"], "x_robots_tag": {"all": "index, follow"}}
+2026-12-26T15:15:52Z INFO PAGE url=https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/chiang-mai html_metadata=last_valid_if_any snapshot={"canonical": ["https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/chiang-mai"], "canonical_http": [], "h1": ["Travel to Chiang Mai"], "http_status": 404, "in_sitemap": true, "redirect_to": null, "representation": "html", "robots_meta": {"all": "index, follow"}, "title": ["Chiang Mai Travel Guide: Getting There and Around | TripAsia"], "x_robots_tag": {"all": "index, follow"}}
+2026-12-26T15:15:53Z INFO PAGE url=https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/hanoi html_metadata=current snapshot={"canonical": ["https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/hanoi"], "canonical_http": [], "h1": ["Travel to Hanoi"], "http_status": 200, "in_sitemap": true, "redirect_to": null, "representation": "html", "robots_meta": {"all": "index, follow"}, "title": ["Hanoi Travel Guide: Buses, Trains and Day Trips | TripAsia"], "x_robots_tag": {"all": "index, follow"}}
+2026-12-26T15:15:54Z INFO PAGE url=https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/krabi html_metadata=current snapshot={"canonical": ["https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/krabi"], "canonical_http": [], "h1": ["Travel to Krabi"], "http_status": 200, "in_sitemap": true, "redirect_to": null, "representation": "html", "robots_meta": {"all": "index, follow"}, "title": ["Krabi Travel Guide: Ferries, Buses & Island Transfers | TripAsia"], "x_robots_tag": {"all": "index, follow"}}
+2026-12-26T15:15:55Z INFO PAGE url=https://tripasia-test-site-974959403130.asia-southeast1.run.app/guides/andaman-island-hopping html_metadata=last_valid_if_any snapshot={"canonical": ["https://tripasia-test-site-974959403130.asia-southeast1.run.app/guides/andaman-island-hopping"], "canonical_http": [], "h1": ["Island hopping in the Andaman Sea"], "http_status": 301, "in_sitemap": true, "redirect_to": "https://tripasia-test-site-974959403130.asia-southeast1.run.app/", "representation": "html", "robots_meta": {"all": "index, follow"}, "title": ["Andaman Sea Island Hopping: Ferry Routes and Seasons | TripAsia"], "x_robots_tag": {"all": "index, follow"}}
+2026-12-26T15:15:56Z INFO PAGE url=https://tripasia-test-site-974959403130.asia-southeast1.run.app/guides/thailand-overnight-trains html_metadata=current snapshot={"canonical": ["https://tripasia-test-site-974959403130.asia-southeast1.run.app/guides/thailand-overnight-trains"], "canonical_http": [], "h1": ["Thailand's overnight trains: a practical guide"], "http_status": 200, "in_sitemap": true, "redirect_to": null, "representation": "html", "robots_meta": {"all": "index, follow"}, "title": ["Thailand Overnight Trains: Classes, Routes and Tips | TripAsia"], "x_robots_tag": {"all": "index, follow"}}
+2026-12-26T15:15:57Z INFO PAGE url=https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-chiang-mai html_metadata=current snapshot={"canonical": ["https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-chiang-mai"], "canonical_http": [], "h1": ["Bangkok to Chiang Mai"], "http_status": 200, "in_sitemap": true, "redirect_to": null, "representation": "html", "robots_meta": {"all": "index, follow"}, "title": ["Bangkok to Chiang Mai by Bus, Train or Flight | TripAsia"], "x_robots_tag": {"all": "index, follow"}}
+2026-12-26T15:15:58Z INFO PAGE url=https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-pattaya html_metadata=current snapshot={"canonical": ["https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-pattaya"], "canonical_http": [], "h1": ["Bangkok to Pattaya"], "http_status": 200, "in_sitemap": true, "redirect_to": null, "representation": "html", "robots_meta": {"all": "index, follow"}, "title": ["Bangkok to Pattaya by Bus, Minivan or Taxi | TripAsia"], "x_robots_tag": {"all": "index, follow"}}
+2026-12-26T15:15:59Z INFO PAGE url=https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-siem-reap html_metadata=current snapshot={"canonical": ["https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-siem-reap"], "canonical_http": [], "h1": ["Bangkok to Siem Reap"], "http_status": 200, "in_sitemap": true, "redirect_to": null, "representation": "html", "robots_meta": {"all": "index, follow"}, "title": ["Bangkok to Siem Reap by Bus or Flight | TripAsia"], "x_robots_tag": {"all": "index, follow"}}
+2026-12-26T15:16:00Z INFO PAGE url=https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/hanoi-to-sapa html_metadata=current snapshot={"canonical": ["https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/hanoi-to-sapa"], "canonical_http": [], "h1": ["Hanoi to Sapa"], "http_status": 200, "in_sitemap": true, "redirect_to": null, "representation": "html", "robots_meta": {"all": "index, follow"}, "title": ["Hanoi to Sapa by Sleeper Bus, Limousine Van or Train | TripAsia"], "x_robots_tag": {"all": "index, follow"}}
+2026-12-26T15:16:01Z INFO PAGE url=https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/krabi-to-koh-lanta html_metadata=current snapshot={"canonical": ["https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/krabi-to-koh-lanta"], "canonical_http": [], "h1": ["Krabi to Koh Lanta"], "http_status": 200, "in_sitemap": true, "redirect_to": null, "representation": "html", "robots_meta": {"all": "index, follow"}, "title": ["Krabi to Koh Lanta by Minivan or Speedboat | TripAsia"], "x_robots_tag": {"all": "index, follow"}}
+2026-12-26T15:16:02Z INFO PAGE url=https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/phuket-to-krabi html_metadata=current snapshot={"canonical": ["https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/phuket-to-krabi"], "canonical_http": [], "h1": ["Phuket to Krabi"], "http_status": 200, "in_sitemap": true, "redirect_to": null, "representation": "html", "robots_meta": {"all": "index, follow"}, "title": ["Phuket to Krabi by Ferry, Bus or Minivan | TripAsia"], "x_robots_tag": {"all": "index, follow"}}
+2026-12-26T15:16:02Z INFO SCAN_SUMMARY pages=13 requests=16 changed_fields=6 unobserved=0
+2026-12-26T15:16:02Z INFO ALERT id=fe3e81b8ab21a6a5c7a6 mode=log
+URL: https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/krabi-to-koh-lanta
+Field: in_sitemap
+Old: false
+New: true
+Detected (UTC): 2026-12-26T15:15:49+00:00
+
+URL: https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/chiang-mai
+Field: http_status
+Old: 200
+New: 404
+Detected (UTC): 2026-12-26T15:15:52+00:00
+
+URL: https://tripasia-test-site-974959403130.asia-southeast1.run.app/guides/andaman-island-hopping
+Field: http_status
+Old: 200
+New: 301
+Detected (UTC): 2026-12-26T15:15:55+00:00
+
+URL: https://tripasia-test-site-974959403130.asia-southeast1.run.app/guides/andaman-island-hopping
+Field: redirect_to
+Old: null
+New: "https://tripasia-test-site-974959403130.asia-southeast1.run.app/"
+Detected (UTC): 2026-12-26T15:15:55+00:00
+
 URL: https://tripasia-test-site-974959403130.asia-southeast1.run.app/guides/thailand-overnight-trains
 Field: h1
-Old: ["Thailand's overnight trains: a practical guide"]
-New: ["Thailand Overnight Trains: Classes, Routes and Tips"]
-Detected (UTC): 2026-12-26T08:34:27+00:00
+Old: ["Thailand Overnight Trains: Classes, Routes and Tips"]
+New: ["Thailand's overnight trains: a practical guide"]
+Detected (UTC): 2026-12-26T15:15:56+00:00
 
 URL: https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-pattaya
 Field: h1
-Old: ["Bangkok to Pattaya"]
-New: []
-Detected (UTC): 2026-12-26T08:34:29+00:00
-
-URL: https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-siem-reap
-Field: robots_meta
-Old: {"all": "noindex, follow"}
-New: {"all": "index, follow"}
-Detected (UTC): 2026-12-26T08:34:30+00:00
-
-URL: https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/hanoi-to-sapa
-Field: h1
 Old: []
-New: ["Hanoi to Sapa"]
-Detected (UTC): 2026-12-26T08:34:31+00:00
-
-URL: https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/phuket-to-krabi
-Field: robots_meta
-Old: {"all": "noindex, follow"}
-New: {"all": "index, follow"}
-Detected (UTC): 2026-12-26T08:34:32+00:00
-2026-12-26T08:34:32Z INFO RUN_END utc=2026-12-26T08:34:32+00:00 status=ok changes=5
+New: ["Bangkok to Pattaya"]
+Detected (UTC): 2026-12-26T15:15:58+00:00
+2026-12-26T15:16:02Z INFO RUN_END utc=2026-12-26T15:16:02+00:00 status=ok changes=6
