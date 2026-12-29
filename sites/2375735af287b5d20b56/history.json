@@ -1,55 +1,55 @@
 {
   "observations": {
     "https://tripasia-test-site-974959403130.asia-southeast1.run.app/": {
-      "at": "2026-12-28T21:06:39Z",
+      "at": "2026-12-29T03:41:53Z",
       "html_metadata": "current"
     },
     "https://tripasia-test-site-974959403130.asia-southeast1.run.app/about": {
-      "at": "2026-12-28T21:06:40Z",
+      "at": "2026-12-29T03:41:54Z",
       "html_metadata": "current"
     },
     "https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/chiang-mai": {
-      "at": "2026-12-28T21:06:41Z",
-      "html_metadata": "current"
+      "at": "2026-12-29T03:41:55Z",
+      "html_metadata": "last_valid_if_any"
     },
     "https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/hanoi": {
-      "at": "2026-12-28T21:06:42Z",
+      "at": "2026-12-29T03:41:56Z",
       "html_metadata": "current"
     },
     "https://tripasia-test-site-974959403130.asia-southeast1.run.app/destinations/krabi": {
-      "at": "2026-12-28T21:06:43Z",
+      "at": "2026-12-29T03:41:57Z",
       "html_metadata": "current"
     },
     "https://tripasia-test-site-974959403130.asia-southeast1.run.app/guides/andaman-island-hopping": {
-      "at": "2026-12-28T21:06:44Z",
+      "at": "2026-12-29T03:41:58Z",
       "html_metadata": "current"
     },
     "https://tripasia-test-site-974959403130.asia-southeast1.run.app/guides/thailand-overnight-trains": {
-      "at": "2026-12-28T21:06:45Z",
+      "at": "2026-12-29T03:41:59Z",
       "html_metadata": "current"
     },
     "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-chiang-mai": {
-      "at": "2026-12-28T21:06:46Z",
+      "at": "2026-12-29T03:42:00Z",
       "html_metadata": "current"
     },
     "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-pattaya": {
-      "at": "2026-12-28T21:06:47Z",
+      "at": "2026-12-29T03:42:01Z",
       "html_metadata": "current"
     },
     "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/bangkok-to-siem-reap": {
-      "at": "2026-12-28T21:06:48Z",
+      "at": "2026-12-29T03:42:02Z",
       "html_metadata": "current"
     },
     "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/hanoi-to-sapa": {
-      "at": "2026-12-28T21:06:49Z",
+      "at": "2026-12-29T03:42:03Z",
       "html_metadata": "current"
     },
     "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/phuket-to-krabi": {
-      "at": "2026-12-28T21:06:51Z",
+      "at": "2026-12-29T03:42:05Z",
       "html_metadata": "current"
     },
     "https://tripasia-test-site-974959403130.asia-southeast1.run.app/routes/krabi-to-koh-lanta": {
-      "at": "2026-12-28T21:06:50Z",
+      "at": "2026-12-29T03:42:04Z",
       "html_metadata": "current"
     }
   },
@@ -469,6 +469,22 @@
       "alertMode": "log",
       "baselineComplete": true,
       "workflowRun": "52385582948"
+    },
+    {
+      "started": "2026-12-29T03:41:50+00:00",
+      "finished": "2026-12-29T03:42:05+00:00",
+      "pages": 13,
+      "requests": 16,
+      "changes": 2,
+      "errors": 0,
+      "checked": 13,
+      "discoveryComplete": true,
+      "errorDetails": [],
+      "kind": "Scheduled GitHub check",
+      "result": "success",
+      "alertMode": "log",
+      "baselineComplete": true,
+      "workflowRun": "52442921625"
     }
   ],
   "delivery": {
@@ -567,6 +583,10 @@
     "729d827f78121544facf": {
       "label": "Recorded in log",
       "sentAt": "2026-12-28T21:06:51+00:00"
+    },
+    "1a6277fbc94c52f19e15": {
+      "label": "Recorded in log",
+      "sentAt": "2026-12-29T03:42:05+00:00"
     }
   }
 }
